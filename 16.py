@@ -7,7 +7,7 @@
 # Filtrar palabras que empiecen por vocal y convertir a mayuscula
 
 numeros = [2, 3, 5, 7, 11, 13, 14, 15, 17, 18, 19, 20, 21, 23]
-palabras = ["ana", "elefante", "uva", "arbol", "oso", "perro", "higo", "óscar"]
+palabras = ["ana", "elefante", "uva", "arbol", "oso", "perro", "higo"]
 
 # Números primos - LISTA
 
@@ -52,7 +52,7 @@ print(f"Caracteres únicos: {caracteres_unicos}")
 palabras_vocal = []
 
 for palabra in palabras:
-    if palabra[0].lower() in "aeiouáéíóú":
+    if palabra[0].lower() in "aeiou":
         palabras_vocal.append(palabra.upper())
 
 print(f"Palabras vocales: {palabras_vocal}")
